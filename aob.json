@@ -5,9 +5,9 @@
     "Ai_aimbot_HEAD_OFFSET": "0xFD",
     "Ai_aimbot_CHEST_OFFSET": "0x3D7",
     
-    "Aimbot_normal_head_offset": "0xB9",
+    "Aimbot_normal_head_offset": 185,
 
-    "Aimbot_normal_write_offset": "0xB5",
+    "Aimbot_normal_write_offset": 181,
 
     "Sniper_SCOPE_S": "FF FF FF FF 08 00 00 00 00 00 60 40 CD CC 8C 3F 8F C2 F5 3C CD CC CC 3D 06 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 80 3F 33 33 13 40 00 00 B0 3F 00 00 80 3F 01",
     
